@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>التقويم الهجري وأدعية اليوم</title>
+<meta name="description" content="التقويم الهجري وأدعية وأذكار اليوم حسب الوقت: الصباح والمساء والنوم، مع المناسبات الإسلامية.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F6FB;--card:#FFFFFF;--ink:#14213D;--mute:#5B6B88;--green:#1D4F91;--green2:#12305E;--soft:#E3ECF8;--gold:#B8891A;--goldl:#E6C766;--line:#D6E0EE;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0C1526;--card:#14223B;--ink:#E8EEF9;--mute:#9AABC8;--green:#7FB0F0;--soft:#1C2C4D;--gold:#D9B04A;--line:#263A60;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0C1526;--card:#14223B;--ink:#E8EEF9;--mute:#9AABC8;--green:#7FB0F0;--soft:#1C2C4D;--gold:#D9B04A;--line:#263A60;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Naskh Arabic','Amiri',serif;line-height:1.9;font-size:18px}
+main{max-width:720px;margin:0 auto;padding:20px 16px 48px}
+.arch{background:linear-gradient(180deg,#1D4F91,#12305E);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23E6C766' stroke-width='1' opacity='.28'%3E%3Crect x='12' y='12' width='36' height='36'/%3E%3Crect x='12' y='12' width='36' height='36' transform='rotate(45 30 30)'/%3E%3C/g%3E%3C/svg%3E"),linear-gradient(180deg,#1D4F91,#12305E);
+ color:#F6EFD6;text-align:center;border:3px solid var(--goldl);border-bottom:none;border-radius:999px 999px 0 0;padding:64px 20px 26px;margin-top:8px}
+.bism{font-family:'Amiri',serif;font-size:22px;color:var(--goldl);margin:0}
+.big{font-family:'Amiri',serif;font-weight:700;font-size:clamp(84px,24vw,140px);line-height:1.1;color:var(--goldl);margin:4px 0 0}
+.mon{font-family:'Amiri',serif;font-size:clamp(30px,8vw,42px);margin:0;line-height:1.5}
+.greg{margin:4px 0 0;opacity:.85;font-size:17px}
+.adj{display:flex;gap:6px;justify-content:center;align-items:center;margin:14px 0 4px;flex-wrap:wrap;font-size:15px}
+.adj span{opacity:.85}
+.adj button{font:inherit;border:1px solid var(--goldl);background:transparent;color:#F6EFD6;padding:2px 14px;border-radius:999px;cursor:pointer}
+.adj button[aria-pressed="true"]{background:var(--goldl);color:#12305E;font-weight:600}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.base{height:10px;background:var(--goldl);border-radius:0 0 8px 8px}
+h2{font-family:'Amiri',serif;font-size:27px;margin:34px 0 10px;color:var(--green);display:flex;align-items:center;gap:10px}
+h2::before{content:"۞";color:var(--gold);font-size:24px}
+.cal{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.grid .dow{font-size:14px;color:var(--mute);padding:2px 0}
+.grid .d{padding:6px 0 4px;border-radius:10px;font-family:'Amiri',serif;font-size:22px;line-height:1.2}
+.grid .d small{display:block;font-family:'Noto Naskh Arabic',serif;font-size:11px;color:var(--mute);line-height:1.3}
+.grid .today{background:var(--green);color:var(--bg)}
+.grid .today small{color:var(--bg)}
+.grid .fri{background:var(--soft)}
+.grid .white{box-shadow:inset 0 0 0 1.5px var(--gold)}
+.legend{font-size:14px;color:var(--mute);margin:8px 2px 0}
+.occ{background:var(--soft);border-inline-start:5px solid var(--gold);border-radius:10px;padding:8px 14px;margin:10px 0}
+.occ b{display:block;font-family:'Amiri',serif;font-size:21px;color:var(--green)}
+.dua{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:12px 0;position:relative}
+.dua h3{font-family:'Amiri',serif;margin:0 0 6px;font-size:20px;color:var(--green)}
+.dua .t{font-family:'Amiri',serif;font-size:29px;line-height:2.1;margin:0}
+.dua .src{font-size:14px;color:var(--mute);margin:6px 0 0}
+footer{color:var(--mute);font-size:14px;margin-top:34px}
+</style>
+</head>
+<body>
+<main>
+<section aria-live="polite">
+  <div class="arch">
+    <p class="bism">بسم الله الرحمن الرحيم</p>
+    <p class="big" id="hDay"></p>
+    <p class="mon" id="hMon"></p>
+    <p class="greg" id="gDate"></p>
+    <div class="adj" role="group" aria-label="تعديل التاريخ الهجري">
+      <span>رؤية الهلال:</span>
+      <button data-o="-1" aria-pressed="false">يوم أقل</button>
+      <button data-o="0" aria-pressed="true">افتراضي</button>
+      <button data-o="1" aria-pressed="false">يوم أكثر</button>
+    </div>
+  </div>
+  <div class="base"></div>
+</section>
+
+<h2 id="calTitle">الشهر</h2>
+<div class="cal"><div class="grid" id="grid"></div></div>
+<p class="legend">الخلفية الخضراء: اليوم · الظل: الجمعة · الإطار الذهبي: الأيام البيض (13, 14, 15) · الرقم الصغير: التاريخ الميلادي</p>
+
+<div id="occasions"></div>
+
+<h2>أدعية اليوم</h2>
+<p class="legend" id="period"></p>
+<div id="duas"></div>
+
+<footer>التاريخ حسب تقويم أم القرى. يبدأ اليوم الهجري بغروب الشمس، فبعد المغرب اختر «يوم أكثر». تأكد من بداية رمضان والعيدين من الإعلان الرسمي في بلدك.</footer>
+</main>
+
+<script>
+var MONTHS=["محرم","صفر","ربيع الأول","ربيع الآخر","جمادى الأولى","جمادى الآخرة","رجب","شعبان","رمضان","شوال","ذو القعدة","ذو الحجة"];
+var DAYS=["الأحد","الإثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+var ARN=function(n){return String(n)};
+
+function hij(date){
+  var p=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura-nu-latn',{day:'numeric',month:'numeric',year:'numeric'}).formatToParts(date),o={};
+  p.forEach(function(x){if(x.type==='day'||x.type==='month'||x.type==='year')o[x.type]=parseInt(x.value,10)});
+  return o;
+}
+function addDays(d,n){return new Date(d.getFullYear(),d.getMonth(),d.getDate()+n,12)}
+
+var D={
+ morning:{t:"دعاء الصباح",x:"اللَّهُمَّ بِكَ أَصْبَحْنَا وَبِكَ أَمْسَيْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ النُّشُورُ",s:"رواه الترمذي"},
+ evening:{t:"دعاء المساء",x:"اللَّهُمَّ بِكَ أَمْسَيْنَا وَبِكَ أَصْبَحْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوتُ وَإِلَيْكَ الْمَصِيرُ",s:"رواه الترمذي"},
+ sleep:{t:"دعاء النوم",x:"بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",s:"رواه البخاري"},
+ a:{t:"دعاء خيري الدنيا والآخرة",x:"رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",s:"سورة البقرة، الآية 201"},
+ b:{t:"دعاء الحفظ",x:"بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",s:"رواه أبو داود والترمذي"},
+ c:{t:"دعاء التوكل",x:"حَسْبِيَ اللَّهُ لَا إِلَهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",s:"سورة التوبة، الآية 129"},
+ d:{t:"دعاء طلب العلم",x:"رَبِّ زِدْنِي عِلْمًا",s:"سورة طه، الآية 114"},
+ e:{t:"دعاء المغفرة",x:"رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ",s:"رواه أبو داود والترمذي"},
+ salawat:{t:"الصلاة على النبي ﷺ",x:"اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ",s:"يُستحب الإكثار منها يوم الجمعة"},
+ qadr:{t:"دعاء ليلة القدر",x:"اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",s:"رواه الترمذي"},
+ iftar:{t:"دعاء الإفطار",x:"ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",s:"رواه أبو داود"},
+ arafah:{t:"دعاء يوم عرفة",x:"لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",s:"رواه الترمذي"},
+ eid:{t:"تكبير العيد",x:"اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ لَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ وَلِلَّهِ الْحَمْدُ",s:"يُقال في أيام العيد"},
+ moon:{t:"دعاء رؤية الهلال",x:"اللَّهُمَّ أَهِلَّهُ عَلَيْنَا بِالْأَمْنِ وَالْإِيمَانِ وَالسَّلَامَةِ وَالْإِسْلَامِ، رَبِّي وَرَبُّكَ اللَّهُ",s:"رواه الترمذي"}
+};
+var POOL=["a","b","c","d","e"];
+
+function occasions(h,wd){
+  var o=[],k=[],m=h.month,d=h.day;
+  if(m===1&&d===1){o.push(["رأس السنة الهجرية","أول يوم من العام الهجري الجديد."]);k.push("moon")}
+  else if(d===1){o.push(["أول يوم من شهر "+MONTHS[m-1],"بداية شهر جديد."]);k.push("moon")}
+  if(m===1&&(d===9||d===10))o.push(["عاشوراء","يُستحب صيام تاسوعاء وعاشوراء."]);
+  if(m===9){o.push(["شهر رمضان المبارك","شهر الصيام والقرآن."]);k.push("iftar");
+    if(d>=21&&d%2===1){o.push(["ليلة وتر من العشر الأواخر","تُلتمس فيها ليلة القدر."]);k.push("qadr")}}
+  if(m===10&&d===1){o.push(["عيد الفطر المبارك","عيدكم مبارك. يحرم صيام هذا اليوم."]);k.push("eid")}
+  if(m===12&&d===9){o.push(["يوم عرفة","يُستحب صيامه لغير الحاج."]);k.push("arafah")}
+  if(m===12&&d===10){o.push(["عيد الأضحى المبارك","عيدكم مبارك. يحرم صيام هذا اليوم."]);k.push("eid")}
+  if(m===12&&d>=11&&d<=13){o.push(["أيام التشريق","أيام أكل وشرب وذكر لله، ولا صيام فيها."]);k.push("eid")}
+  if(d>=13&&d<=15&&m!==12)o.push(["من الأيام البيض","يُستحب صيام 13 و14 و15 من كل شهر هجري."]);
+  if(wd===5){o.push(["يوم الجمعة","أكثر من الصلاة على النبي ﷺ، وتحرَّ ساعة الإجابة قبل المغرب."]);k.push("salawat")}
+  if((wd===1||wd===4)&&m!==9)o.push([wd===1?"يوم الإثنين":"يوم الخميس","يُستحب صيامه تطوعًا."]);
+  return {o:o,k:k};
+}
+
+function card(x){return '<article class="dua"><h3>'+x.t+'</h3><p class="t">'+x.x+'</p><p class="src">'+x.s+'</p></article>'}
+
+var offset=0;
+try{offset=parseInt(localStorage.getItem('hijriOffset')||'0',10)||0}catch(e){}
+
+function render(){
+  var now=new Date(),today=addDays(new Date(now.getFullYear(),now.getMonth(),now.getDate(),12),offset);
+  var h=hij(today),wd=today.getDay();
+  document.getElementById('hDay').textContent=ARN(h.day);
+  document.getElementById('hMon').textContent=MONTHS[h.month-1]+' '+ARN(h.year)+' هـ';
+  document.getElementById('gDate').textContent=DAYS[wd]+'، '+today.toLocaleDateString('ar-TN-u-nu-latn',{day:'numeric',month:'long',year:'numeric'});
+  document.getElementById('calTitle').textContent='شهر '+MONTHS[h.month-1]+' '+ARN(h.year);
+  document.querySelectorAll('.adj button').forEach(function(b){b.setAttribute('aria-pressed',String(parseInt(b.dataset.o,10)===offset))});
+
+  var first=addDays(today,-(h.day-1)),g='';
+  DAYS.forEach(function(n){g+='<div class="dow">'+n.replace('ال','')+'</div>'});
+  for(var i=0;i<first.getDay();i++)g+='<div></div>';
+  for(var n=0,dt=first;n<30;n++,dt=addDays(first,n)){
+    var hh=hij(dt);if(hh.month!==h.month)break;
+    var c='d';if(hh.day===h.day)c+=' today';else if(dt.getDay()===5)c+=' fri';
+    if(hh.day>=13&&hh.day<=15&&h.month!==12)c+=' white';
+    g+='<div class="'+c+'">'+ARN(hh.day)+'<small>'+ARN(dt.getDate())+'</small></div>';
+  }
+  document.getElementById('grid').innerHTML=g;
+
+  var oc=occasions(h,wd),oh='';
+  oc.o.forEach(function(x){oh+='<div class="occ"><b>'+x[0]+'</b>'+x[1]+'</div>'});
+  document.getElementById('occasions').innerHTML=oh;
+
+  var hr=now.getHours(),per,key,lab;
+  if(hr>=4&&hr<12){per='morning';key='morning';lab='الوقت الآن: الصباح، وقت أذكار الصباح'}
+  else if(hr>=12&&hr<16){per='noon';key=null;lab='الوقت الآن: الظهيرة'}
+  else if(hr>=16&&hr<21){per='evening';key='evening';lab='الوقت الآن: المساء، وقت أذكار المساء'}
+  else{per='night';key='sleep';lab='الوقت الآن: الليل، وقت النوم'}
+  document.getElementById('period').textContent=lab;
+  var seed=Math.floor(today.getTime()/86400000),list=[];
+  if(key){var cur=Object.assign({},D[key]);cur.t='الآن: '+cur.t;list.push(cur)}
+  oc.k.forEach(function(k){list.push(D[k])});
+  var np=key?2:3;
+  for(var j=0;j<np;j++)list.push(D[POOL[(seed+j)%POOL.length]]);
+  document.getElementById('duas').innerHTML=list.map(card).join('');
+}
+
+document.querySelectorAll('.adj button').forEach(function(b){
+  b.addEventListener('click',function(){
+    offset=parseInt(b.dataset.o,10);
+    try{localStorage.setItem('hijriOffset',String(offset))}catch(e){}
+    render();
+  });
+});
+render();
+setInterval(render,60000);
+</script>
+</body>
+</html>
